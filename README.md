@@ -1,4 +1,4 @@
-### Hong Jiwan (`VVJIWAN`)
+### Hong Jiwan
 
 Exploring **model compression & quantization**, **GPU Optimization**, **Transformer architectures**, and **AI agents & RAG**.
 
