@@ -1,14 +1,8 @@
 ### Hong Jiwan
 
-Exploring **model compression & quantization**, **GPU Optimization**, **Transformer architectures**, and **AI agents & RAG**.
+LLM 양자화와 GPU 최적화를 공부하며, 로컬 AI 에이전트의 문제를 실험하고 도구로 만듭니다.
 
----
-
-#### Interests
-- **Model Compression & Quantization**: Low-bit quantization, memory-efficient model representation, and accuracy–efficiency trade-offs
-- **GPU Optimization**: Compute efficiency, memory bandwidth & bottleneck analysis, and resource-aware execution
-- **Transformer Architectures**: Architectural internals, Attention/FFN structure, and efficiency-oriented design
-- **AI Agents & RAG**: Tool-augmented agent workflows and retrieval-augmented generation systems
+**관심 분야**: 모델 경량화·양자화 · GPU 최적화 · 트랜스포머 구조 · AI 에이전트·RAG
 
 ---
 
